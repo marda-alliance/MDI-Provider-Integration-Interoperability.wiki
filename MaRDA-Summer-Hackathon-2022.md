@@ -55,9 +55,9 @@ This topic is best suited for MDI researchers and other MaRDA Working Group memb
 
 ## Event Agenda
 
-|                             | Monday 2022-08-01 | Tuesday 2022-08-02 | Wednesday 2022-08-03 | Thursday 2022-08-04 | Friday 2022-08-05 |
-|:---------------------------:|-------------------|--------------------|----------------------|---------------------|-------------------|
-|   **Morning 09:00 - 11:30** |                   | Topic 1 Session    | Topic 2 Session      | Topic 3 Session     | Topic 3 Session   |
-|     **Lunch 11:30 - 13:00** |                   | Lunch              | Lunch                | Lunch               |                   |
-| **Afternoon 13:00 - 17:00** | Topic 1 Session   | Topic 2 Session    | Topic 2 Session      | Topic 3 Session     |                   |
-|   **Evening 18:00 - 20:00** | Social/Dinner     | Social/Dinner      | Social/Dinner        | Social/Dinner       |                   |
+|                                  | Monday <br> 2022-08-01 | Tuesday <br> 2022-08-02 | Wednesday <br> 2022-08-03 | Thursday <br> 2022-08-04 | Friday <br> 2022-08-05 |
+|:--------------------------------:|------------------------|-------------------------|---------------------------|--------------------------|------------------------|
+|   **Morning <br> 09:00 - 11:30** |                        | Topic 1 Session         | Topic 2 Session           | Topic 3 Session          | Topic 3 Session        |
+|     **Lunch <br> 11:30 - 13:00** |                        | Lunch                   | Lunch                     | Lunch                    |                        |
+| **Afternoon <br> 13:00 - 17:00** | Topic 1 Session        | Topic 2 Session         | Topic 2 Session           | Topic 3 Session          |                        |
+|   **Evening <br> 18:00 - 20:00** | Social/Dinner          | Social/Dinner           | Social/Dinner             | Social/Dinner            |                        |
