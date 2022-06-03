@@ -55,6 +55,8 @@ This topic is best suited for MDI researchers and other MaRDA Working Group memb
 
 ## Event Agenda
 
+Feel free to attend only the topics relevant to you. You do not need to attend every session to participate.
+
 |                                  | Monday <br> 2022-08-01 | Tuesday <br> 2022-08-02 | Wednesday <br> 2022-08-03 | Thursday <br> 2022-08-04 | Friday <br> 2022-08-05 |
 |:--------------------------------:|------------------------|-------------------------|---------------------------|--------------------------|------------------------|
 |   **Morning <br> 09:00 - 11:30** |                        | Topic 1 Session         | Topic 2 Session           | Topic 3 Session          | Topic 3 Session        |
