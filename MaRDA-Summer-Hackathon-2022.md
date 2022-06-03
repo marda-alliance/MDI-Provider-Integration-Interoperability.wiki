@@ -1,5 +1,3 @@
-# MaRDA Summer Hackathon 2022
-
 _Sponsored by Georgia Institute of Technology and the NSF South Big Data Hub_
 
 ## Event Information
