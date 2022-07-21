@@ -22,9 +22,6 @@ svenpvoigt@gatech.edu
 matthew.jacobsen.1@us.af.mil  
 eva.campo@ronininstitute.org 
 
-### RSVP
-https://forms.gle/CZsCj8ioyPZpSiHs6
-
 ## Event Purpose
 
 We will host a 3-topic hackathon, which is designed to appeal to diverse skill levels and interests within Materials Science and Engineering (MSE) and Materials Data Infrastructure (MDI):
