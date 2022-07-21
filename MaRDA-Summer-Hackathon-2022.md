@@ -15,7 +15,6 @@ Atlanta GA 30332
 ### Registration
 $0.00  
 You pay for your own transportation, lodging, food, drink, and social events. 
-A limited amount of travel support is available on an as needed basis.
 
 ### Contact
 zachary.trautt@nist.gov  
