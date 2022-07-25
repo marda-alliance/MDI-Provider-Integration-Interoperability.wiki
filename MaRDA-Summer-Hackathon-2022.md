@@ -1,4 +1,4 @@
-_Sponsored by Georgia Institute of Technology and the NSF South Big Data Hub_
+_A Workshop sponsored by Georgia Institute of Technology and the NSF South Big Data Hub_
 
 ## Event Information
 
@@ -24,28 +24,28 @@ eva.campo@ronininstitute.org
 
 ## Event Purpose
 
-We will host a 3-topic hackathon, which is designed to appeal to diverse skill levels and interests within Materials Science and Engineering (MSE) and Materials Data Infrastructure (MDI):
+We will host a 3-topic hackathon workshop, which is designed to appeal to diverse skill levels and interests within Materials Science and Engineering (MSE) and Materials Data Infrastructure (MDI):
 
-### Topic 1: Introductory Scientific Computing Skills Bootcamp 
+### Topic 1: Introductory Scientific Computing Skills Bootcamp/Workshop 
 
-This topic is best suited for MSE researchers who normally use spreadsheets and want to learn additional data management skills. This bootcamp will include:
+This workshop topic is best suited for MSE researchers who normally use spreadsheets and want to learn additional data management skills. This bootcamp will include:
 
 * Half-day instruction session on The Unix Shell for basic file management.
 * Half-day instruction session on Python for basic interaction with online MDI platforms.
 
-### Topic 2: FAIR Microstructure Data Hackathon 
+### Topic 2: FAIR Microstructure Data Hackathon/Workshop
 
-This topic is best suited for MSE and MDI researchers who are performing work that involves microscopy, microstructure, and process-structure-property relationships. Attendees are strongly encouraged to bring their own research data and have basic skills in unix/python (or attend the Topic 1 sessions). This hackathon will include:
+This workshop topic is best suited for MSE and MDI researchers who are performing work that involves microscopy, microstructure, and process-structure-property relationships. Attendees are strongly encouraged to bring their own research data and have basic skills in unix/python (or attend the Topic 1 sessions). This hackathon will include:
 
 * Half-day collaborative team whiteboard session discussing minimum metadata requirements for materials processes, microstructures, and properties.
 * Half-day collaborative team coding session with the goal of uploading and sharing FAIR data and metadata to an online MDI platform.
 * Half-day collaborative team coding session with the goal of searching and using FAIR data and metadata from an online MDI platform. This final session will include a team report out.
 
-### Topic 3: MaRDA Working Group Hackathon 
+### Topic 3: MaRDA Working Group Hackathon/Workshop
 
-This topic is best suited for MDI researchers and other MaRDA Working Group members who are performing work that furthers the mission of MaRDA. The MaRDA MDI Provider Integration and Interoperability Working Group will meet in this session to work on Leveraging Event-Driven Applications and Real-Time Stream Processing in MSE. This hackathon will include:
+This workshop topic is best suited for MDI researchers and other MaRDA Working Group members who are performing work that furthers the mission of MaRDA. The MaRDA MDI Provider Integration and Interoperability Working Group will meet in this session to work on Leveraging Event-Driven Applications and Real-Time Stream Processing in MSE. This hackathon will include:
 
-* Half-day collaborative group whiteboard and teambuilding session with the goal identifying teams and work streams for the duration of the hackathon.
+* Half-day collaborative group whiteboard and team-building session with the goal identifying teams and work streams for the duration of the hackathon.
 * Half-day collaborative team coding/working session with the goal of developing new tools/outputs to further the mission of MaRDA Working Groups.
 * Half-day collaborative team coding/working session with the goal of developing new tools/outputs to further the mission of MaRDA Working Groups. This final session will include a team report out.
 
