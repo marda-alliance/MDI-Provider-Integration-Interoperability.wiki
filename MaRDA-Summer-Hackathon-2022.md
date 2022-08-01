@@ -7,11 +7,11 @@ August 1st - 5th, 2022
 
 ### Location
 
-Georgia Institute of Technology  
-Klaus Advanced Computing Building
-**1116 East & West Seminar Room Klaus ** 
-266 Ferst Drive, NW  
-Atlanta GA 30332
+Georgia Institute of Technology <br/>
+Klaus Advanced Computing Building <br/>
+**1116 East & West Seminar Room Klaus** <br/>
+266 Ferst Drive, NW <br/>
+Atlanta GA 30332 <br/>
 
 ### Registration
 $0.00  
